@@ -3,28 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>シンプルメモ</title>
+    <title>メモ</title>
     <style>
+        /* 画面全体を使って、テキストを入力するだけのスタイル */
         body, html {
             margin: 0;
             padding: 0;
             height: 100%;
-            overflow: hidden;
+            overflow: hidden; /* スクロールをボディ全体でさせない */
         }
         #memo-area {
             width: 100%;
             height: 100%;
             padding: 20px;
-            box-sizing: border-box;
+            box-sizing: border-box; /* paddingをwidth/heightに含める */
             border: none;
-            outline: none;
+            outline: none; /* フォーカス時の枠線を消す */
             font-size: 16px;
-            font-family: monospace;
-            resize: none;
+            font-family: monospace; /* 見やすいフォント */
+            resize: none; /* サイズ変更ハンドルを消す */
         }
     </style>
 </head>
 <body>
+
+<textarea id="memo-area" placeholder="ここにテキストを入力..."></textarea>
 
 </body>
 </html>
